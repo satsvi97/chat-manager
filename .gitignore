@@ -1,0 +1,18 @@
+﻿# Логи и временные файлы
+*.log
+*.tmp
+*.zip
+st-server*.log
+
+# ОС
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Редакторы
+.vscode/
+.idea/
+
+# node
+node_modules/
+package-lock.json

@@ -1,0 +1,12 @@
+{
+  "display_name": "✦ CHAT MANAGER ✦",
+  "loading_order": 150,
+  "requires": [],
+  "optional": [],
+  "js": "index.js",
+  "css": "style.css",
+  "author": "satsvi97",
+  "version": "0.3.2",
+  "homePage": "https://github.com/satsvi97/chat-manager",
+  "auto_update": false
+}
